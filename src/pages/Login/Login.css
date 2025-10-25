@@ -1,0 +1,31 @@
+.login-background {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        rgba(255,255,255,0.5),
+        rgba(255,255,255,0.5)), 
+        url("../../assets/POS-scaled.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+.card-body{
+    padding: 2rem;
+}
+.cardd{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border: none;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    width: 90%; /* Más flexible para móviles */
+    max-width: 480px;
+    min-width: 320px; /* Ancho mínimo para buena visualización */
+    border-radius: 10px; /* Bordes un poco más redondeados */
+    padding: 2rem; /* Espaciado interno adecuado */
+    margin: 2rem auto; /* Centrado vertical y horizontal */
+    transition: all 0.3s ease;
+}
